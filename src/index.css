@@ -1,0 +1,17 @@
+/* * {
+  border-width: 1px;
+  border-color: azure;
+} */
+
+@import "tailwindcss";
+
+:root {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  font-weight: 400;
+  /* background-image: url(/sis/public/img/bg/dragen.png); */
+  /* background-color: #242424; */
+  background-color: #3b3a3a;
+}
